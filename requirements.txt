@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+PyPDF2
+PyMuPDF
+sentence-transformers
+faiss-cpu
+rank-bm25
+google-generativeai
+tqdm
+numpy
+scikit-learn
+streamlit
